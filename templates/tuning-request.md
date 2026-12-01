@@ -2,12 +2,7 @@
 
 > **SYNTHETIC SAMPLE — worked example.** Every value below is
 > from the lab scenario (approved scanner 198.51.100.23, rule
-> 100104). It is not a real tuning request. Copy this file and
-> replace the values with your real false-positive evidence.
-
-Open this when a rule keeps firing false positives. Do not edit
-a detection rule yourself without approval — propose the change
-here and let the rule owner decide.
+> 100104). It is not a real tuning request.
 
 ## Rule name
 

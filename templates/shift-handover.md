@@ -3,11 +3,6 @@
 > **SYNTHETIC SAMPLE — worked example.** Every value below comes
 > from the lab scenario in `../siem-detection-lab` (attacker
 > 203.0.113.50, host lab-web, 14 Sep 2026). It is not a real shift.
-> Copy this file and replace the values with your real handover.
-
-Fill this in at the end of every shift. Hand it to the incoming
-analyst in person or in the handover channel — do not just leave
-it in a file.
 
 ## Outgoing shift
 

@@ -3,12 +3,7 @@
 > **SYNTHETIC SAMPLE — worked example.** Every value below comes
 > from the lab scenario in `../siem-detection-lab` (attacker
 > 203.0.113.50, host lab-web, 14 Sep 2026) and the enrichment table
-> in `../ioc-enricher`. It is not a real incident. Copy this file
-> and replace the values with your real incident data.
-
-Copy this template for every incident you escalate or track.
-Fill in every field — L2 should be able to start without
-re-investigating.
+> in `../ioc-enricher`. It is not a real incident.
 
 ## Title
 
